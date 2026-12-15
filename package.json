@@ -1,10 +1,10 @@
 {
   "name": "germanconjugator",
   "version": "1.0.0",
-  "description": "This is some of the code for a fun German verb conjugation game built with Javascript, HTML, and CSS.",
-  "main": "index.js",
+  "description": "A browser game for practicing German verb conjugation.",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build": "node build.mjs",
+    "typecheck": "tsc --noEmit"
   },
   "author": "",
   "license": "ISC",
@@ -12,6 +12,8 @@
     "canvas-confetti": "^1.9.3"
   },
   "devDependencies": {
-    "@types/canvas-confetti": "^1.9.0"
+    "@types/canvas-confetti": "^1.9.0",
+    "esbuild": "0.28.1",
+    "typescript": "5.9.3"
   }
 }
