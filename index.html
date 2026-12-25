@@ -9,6 +9,15 @@
     />
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      if (location.origin === 'https://gabecodez.github.io' && location.pathname.startsWith('/germanconjugator/')) {
+        const ads = document.createElement('script')
+        ads.async = true
+        ads.crossOrigin = 'anonymous'
+        ads.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7669980320440394'
+        document.head.append(ads)
+      }
+    </script>
     <title>German Verb Conjugator Game</title>
     <link rel="icon" href="Flag_of_Germany.svg.png" type="image/x-icon" />
     <link rel="stylesheet" href="verbconjugatorstyles.css?ver=1.0" />
@@ -364,6 +373,7 @@
       </div>
       <div class="cover-panel" id="cover-panel"></div>
     </div>
+    <p style="text-align:center;font:14px/1.6 system-ui"><a style="color:#314459" href="https://gabecodez.github.io/privacy.html">Privacy and ads</a></p>
     <script src="scripts/german_verb_game.js"></script>
   <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"36ef973e33aa4863bb3443e5e3e0b329"}'></script>
   </body>
